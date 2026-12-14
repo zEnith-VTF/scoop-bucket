@@ -1,12 +1,12 @@
 {
-    "version": "1.2.0",
+    "version": "1.3.0",
     "description": "Translate selected text, look up English words and rewrite in place on Windows 11.",
     "homepage": "https://github.com/zEnith-VTF/GlobalRewriter",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/zEnith-VTF/GlobalRewriter/releases/download/v1.2.0/GlobalRewriter.exe",
-            "hash": "9d6eda79ac3c673d5cc5f7ea8c35e7648103e0276f45d4d735e35f84a98d41c2"
+            "url": "https://github.com/zEnith-VTF/GlobalRewriter/releases/download/v1.3.0/GlobalRewriter.exe",
+            "hash": "2085f8cea93f0757faba4b6bc45ac35e13e2b165c29c636f078d259c604b83af"
         }
     },
     "bin": [
